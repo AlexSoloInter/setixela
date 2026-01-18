@@ -1,0 +1,5 @@
+{
+  "name": "Dance Machine 98",
+  "description": "A fully functional browser-based music sequencer inspired by 90s dance music creation software. Features real-time synthesis, pattern sequencing, and a retro UI.",
+  "requestFramePermissions": []
+}
